@@ -1,5 +1,15 @@
 window.FALLING_RECENT_EVENTS = [
   {
+    "addedOn": "2026-11-29",
+    "timeline": "islamic",
+    "year": 2026,
+    "title": {
+      "en": "November 27, 2026: Canada's Supreme Court largely upholds Quebec Bill 21",
+      "he": "27 בנובמבר 2026: בית המשפט העליון של קנדה מאשר את רוב הוראות חוק 21 של קוויבק",
+      "ar": "27 نوفمبر 2026: المحكمة العليا الكندية تؤيد معظم أحكام قانون كيبيك رقم 21"
+    }
+  },
+  {
     "addedOn": "2026-11-25",
     "timeline": "jewish",
     "year": 2026,
