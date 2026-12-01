@@ -1,5 +1,15 @@
 window.FALLING_RECENT_EVENTS = [
   {
+    "addedOn": "2026-12-01",
+    "timeline": "jewish",
+    "year": 2026,
+    "title": {
+      "en": "November 27, 2026: Ofcom revokes Lualua TV's UK broadcasting licence",
+      "he": "27 בנובמבר 2026: אופקום מבטל את רישיון השידור הבריטי של לולואה TV",
+      "ar": "27 نوفمبر 2026: أوفكوم تلغي ترخيص البث البريطاني لقناة اللؤلؤة"
+    }
+  },
+  {
     "addedOn": "2026-11-29",
     "timeline": "islamic",
     "year": 2026,
